@@ -1,0 +1,18 @@
+[saves]
+testfile = false
+save3 = true
+save1 = true
+save2 = true
+[stats]
+totalSecs = 59
+totalMins = 57
+totalSessions = 36
+avgHours = 0
+totalHours = 0
+avgMins = 1
+avgSecs = 36
+[parentalControls]
+timeLimit = false
+timeEnd = "23:08"
+password = "pass"
+timeStart = "01:22"

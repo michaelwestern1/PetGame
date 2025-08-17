@@ -1,0 +1,20 @@
+[game]
+score = 19
+inuse = true
+lastPlayed = "2025-05-07T21:14:19.906031"
+[pet]
+sleep = 120
+happiness = 87
+name = "bob"
+health = 80
+dead = false
+state = "normal"
+type = "ghost"
+hunger = 89
+[Inventory]
+apple = 5
+ball = 5
+teddy = 3
+cake = 1
+fidgetspinner = 1
+applepie = 1

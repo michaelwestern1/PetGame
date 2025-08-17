@@ -1,0 +1,20 @@
+[game]
+score = 373
+inuse = true
+lastPlayed = "2025-05-07T21:13:25.893815"
+[pet]
+sleep = 98
+happiness = 86
+name = "sdsds"
+health = 150
+dead = false
+state = "normal"
+type = "dragon"
+hunger = 106
+[Inventory]
+apple = 5
+ball = 4
+teddy = 2
+cake = 0
+fidgetspinner = 1
+applepie = 2
